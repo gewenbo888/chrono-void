@@ -1,0 +1,1989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CHRONO VOID · The Ultimate Time Travel Knowledge System</title>
+
+<!-- SEO · GEO -->
+<meta name="description" content="A cinematic archive of time travel: the physics of relativity and quantum time, the paradoxes, the wormholes, the machines that have never been built, the civilizations that might one day build them, and the philosophy under all of it." />
+<meta name="keywords" content="time travel, black hole, wormhole, time dilation, relativity, paradox, multiverse, closed timelike curves, Kardashev, time philosophy, chrono, void" />
+<meta name="author" content="Gewenbo" />
+<link rel="canonical" href="https://chrono-void.psyverse.fun/" />
+<link rel="alternate" hreflang="en" href="https://chrono-void.psyverse.fun/" />
+<link rel="alternate" hreflang="x-default" href="https://chrono-void.psyverse.fun/" />
+<meta property="og:title" content="CHRONO VOID" />
+<meta property="og:description" content="The Ultimate Time Travel Knowledge System — physics, paradoxes, wormholes, machines, civilizations, multiverses, philosophy." />
+<meta property="og:url" content="https://chrono-void.psyverse.fun/" />
+<meta property="og:site_name" content="Psyverse" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="CHRONO VOID" />
+<meta name="twitter:description" content="The Ultimate Time Travel Knowledge System." />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#02020a" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "CHRONO VOID",
+  "alternateName": "The Ultimate Time Travel Knowledge System",
+  "description": "A cinematic archive of time travel — physics, paradoxes, wormholes, machines, civilizations, multiverses, philosophy.",
+  "url": "https://chrono-void.psyverse.fun/",
+  "inLanguage": ["en"],
+  "author": { "@type": "Person", "name": "Gewenbo", "url": "https://psyverse.fun/" },
+  "publisher": { "@type": "Organization", "name": "Psyverse", "url": "https://psyverse.fun/" }
+}
+</script>
+<!-- /SEO · GEO -->
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><radialGradient id='g' cx='50%25' cy='50%25'><stop offset='0' stop-color='%2302020a'/><stop offset='0.55' stop-color='%2302020a'/><stop offset='0.6' stop-color='%23ffd66e'/><stop offset='0.85' stop-color='%23b465ff'/><stop offset='1' stop-color='%2302020a'/></radialGradient></defs><rect width='32' height='32' rx='6' fill='%2302020a'/><circle cx='16' cy='16' r='13' fill='url(%23g)'/></svg>" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400;1,500&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<script src="https://analytics-dashboard-two-blue.vercel.app/tracker.js" defer></script>
+
+<style>
+:root {
+  --void: #02020a;
+  --void-1: #06061a;
+  --void-2: #0a0a25;
+  --void-3: #15153d;
+  --ink-0: #f5f4ff;
+  --ink-1: #d8d6f0;
+  --ink-2: #8e8cb0;
+  --ink-3: #4a4870;
+  --line: rgba(245, 244, 255, 0.08);
+  --line-strong: rgba(245, 244, 255, 0.18);
+  --cyan: #00f0ff;
+  --cyan-soft: #7af3ff;
+  --violet: #b465ff;
+  --violet-soft: #d8b5ff;
+  --gold: #ffd66e;
+  --gold-soft: #ffe8a8;
+  --blue: #4a5cff;
+  --plasma: #ff5fa2;
+  --display: 'Cinzel', Georgia, serif;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --max: 1320px;
+  --r-sm: 4px;
+  --r-md: 10px;
+  --r-lg: 18px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--void); color: var(--ink-1);
+  font-family: var(--sans); font-size: 15.5px; line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--cyan); }
+button { font: inherit; color: inherit; cursor: pointer; }
+::selection { background: var(--cyan); color: var(--void); }
+
+/* ---------- Background field ---------- */
+.bg-field {
+  position: fixed; inset: 0; z-index: -3;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(180, 101, 255, 0.10), transparent 60%),
+    radial-gradient(ellipse 50% 50% at 90% 30%, rgba(0, 240, 255, 0.06), transparent 60%),
+    radial-gradient(ellipse 50% 60% at 10% 80%, rgba(255, 214, 110, 0.06), transparent 60%);
+}
+canvas#starfield { position: fixed; inset: 0; z-index: -2; pointer-events: none; opacity: 0.6; }
+
+/* ---------- Top scroll progress ---------- */
+.progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 0;
+  background: linear-gradient(90deg, var(--cyan), var(--violet), var(--gold));
+  z-index: 100; transition: width 0.1s linear;
+  box-shadow: 0 0 12px rgba(0, 240, 255, 0.6);
+}
+
+/* ---------- Nav ---------- */
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  background: color-mix(in srgb, var(--void) 75%, transparent);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner {
+  max-width: var(--max); margin: 0 auto;
+  display: flex; align-items: center; gap: 22px;
+  padding: 14px 24px;
+}
+.brand {
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--display); font-weight: 600; font-size: 16px;
+  color: var(--ink-0); letter-spacing: 0.16em; text-transform: uppercase;
+}
+.brand .glyph {
+  width: 24px; height: 24px; border-radius: 50%;
+  position: relative;
+  background: radial-gradient(circle at 50% 50%, var(--void) 38%, var(--gold) 42%, var(--violet) 70%, var(--void) 95%);
+  box-shadow: 0 0 14px rgba(180, 101, 255, 0.5);
+}
+.nav-links { display: flex; gap: 0; flex-wrap: wrap; flex: 1; justify-content: center; font-family: var(--mono); font-size: 11px; }
+.nav-links a {
+  padding: 6px 9px; color: var(--ink-2);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  transition: color 0.18s, text-shadow 0.18s;
+}
+.nav-links a:hover { color: var(--cyan); text-shadow: 0 0 8px rgba(0, 240, 255, 0.5); }
+.cinema-toggle {
+  background: transparent; border: 1px solid var(--line-strong);
+  padding: 5px 12px; border-radius: 99px;
+  color: var(--ink-2); font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  transition: all 0.2s;
+}
+.cinema-toggle:hover { border-color: var(--cyan); color: var(--cyan); }
+.cinema-toggle.active { background: var(--cyan); color: var(--void); border-color: var(--cyan); }
+@media (max-width: 1100px) { .nav-links { display: none; } }
+
+section { padding: 110px 24px; position: relative; }
+.wrap { max-width: var(--max); margin: 0 auto; }
+
+.eyebrow {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--cyan); margin-bottom: 14px;
+  display: inline-flex; align-items: center; gap: 10px;
+}
+.eyebrow::before { content: ''; width: 24px; height: 1px; background: var(--cyan); display: inline-block; }
+
+.module-tag {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--ink-2); margin-bottom: 14px;
+}
+.module-tag .roman {
+  color: var(--violet); border: 1px solid var(--violet); padding: 2px 9px; border-radius: 99px;
+  background: color-mix(in srgb, var(--violet) 8%, transparent);
+}
+
+.display, h1.display {
+  font-family: var(--display); font-weight: 600;
+  font-size: clamp(40px, 6vw, 76px); line-height: 1.04; letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-0); margin: 0 0 22px;
+}
+h2 {
+  font-family: var(--display); font-weight: 500;
+  font-size: clamp(28px, 4vw, 46px); line-height: 1.1; letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-0); margin: 0 0 18px; max-width: 32ch;
+}
+h2 em {
+  font-family: var(--serif); font-style: italic; font-weight: 400; text-transform: none;
+  letter-spacing: 0; color: var(--cyan);
+}
+h3 { font-family: var(--display); font-weight: 500; font-size: 18px; color: var(--ink-0); margin: 0 0 10px; line-height: 1.25; letter-spacing: 0.06em; text-transform: uppercase; }
+h4 { font-family: var(--mono); font-weight: 500; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-2); margin: 0 0 8px; }
+p { color: var(--ink-2); margin: 0 0 14px; }
+.lede { font-family: var(--serif); font-size: 19px; color: var(--ink-1); max-width: 70ch; line-height: 1.55; font-weight: 300; }
+.section-head { max-width: 820px; margin-bottom: 48px; }
+code, .mono { font-family: var(--mono); font-size: 12.5px; color: var(--ink-1); }
+pre {
+  font-family: var(--mono); font-size: 12.5px; line-height: 1.55;
+  background: var(--void-1); border: 1px solid var(--line);
+  border-radius: var(--r-md); padding: 18px 20px;
+  overflow-x: auto; color: var(--ink-1); margin: 0 0 14px;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  position: relative;
+  min-height: 100vh; display: grid; place-items: center;
+  padding: 100px 24px;
+  overflow: hidden;
+}
+canvas#blackhole {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  z-index: 0;
+  filter: blur(0.4px) saturate(115%);
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0; z-index: 1;
+  background: radial-gradient(ellipse 120% 80% at 50% 50%, transparent 30%, var(--void) 95%);
+}
+.hero-inner { position: relative; z-index: 2; max-width: 1100px; text-align: center; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 12px;
+  padding: 7px 18px; border: 1px solid rgba(255, 214, 110, 0.4); border-radius: 99px;
+  background: rgba(2, 2, 10, 0.5); margin-bottom: 30px;
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--gold-soft);
+  backdrop-filter: blur(8px);
+}
+.hero-badge .glyph {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 8px var(--gold);
+  animation: pulse 2.4s infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+.hero h1 {
+  font-family: var(--display); font-weight: 500;
+  font-size: clamp(36px, 6vw, 76px); line-height: 1.05; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--ink-0); margin: 0 0 22px;
+  text-shadow: 0 0 24px rgba(0, 240, 255, 0.18), 0 0 60px rgba(180, 101, 255, 0.12);
+}
+.hero h1 em {
+  font-family: var(--serif); font-style: italic; font-weight: 300;
+  text-transform: none; letter-spacing: 0;
+  background: linear-gradient(120deg, var(--cyan), var(--violet) 60%, var(--gold));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.hero p.subtitle {
+  font-family: var(--serif); font-size: clamp(17px, 2vw, 21px); font-weight: 300;
+  color: var(--ink-1); max-width: 60ch; margin: 0 auto 38px;
+}
+.cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 13px 24px; border-radius: var(--r-sm); font-size: 12px; font-weight: 500;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  transition: all 0.2s;
+  border: 1px solid transparent; font-family: var(--mono);
+}
+.btn-primary {
+  background: var(--cyan); color: var(--void);
+}
+.btn-primary:hover { background: var(--cyan-soft); transform: translateY(-1px); }
+.btn-ghost {
+  border-color: var(--line-strong); color: var(--ink-1);
+  background: rgba(2,2,10,0.4); backdrop-filter: blur(6px);
+}
+.btn-ghost:hover { border-color: var(--cyan); color: var(--cyan); }
+.btn .arrow { transition: transform 0.2s; }
+.btn:hover .arrow { transform: translateX(3px); }
+
+.divider {
+  height: 1px; max-width: var(--max); margin: 0 auto;
+  background: linear-gradient(90deg, transparent, var(--line-strong), transparent);
+}
+
+/* ---------- Manifesto ---------- */
+.manifesto {
+  font-family: var(--serif); font-style: italic; font-weight: 300;
+  font-size: clamp(26px, 3.4vw, 42px); line-height: 1.22; color: var(--ink-0);
+  border-left: 2px solid var(--cyan); padding-left: 28px; margin: 0;
+  max-width: 36ch;
+}
+.thesis-cols { display: grid; grid-template-columns: 1fr 1.4fr; gap: 56px; align-items: start; }
+@media (max-width: 900px) { .thesis-cols { grid-template-columns: 1fr; gap: 28px; } }
+.thesis-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 26px; }
+@media (max-width: 600px) { .thesis-grid { grid-template-columns: 1fr; } }
+.pillar {
+  padding: 18px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--violet) 4%, transparent), transparent);
+}
+.pillar h4 { color: var(--cyan); }
+.pillar p { font-size: 13.5px; margin: 0; }
+
+/* ---------- Timeline (M1) ---------- */
+.timeline-rail {
+  overflow-x: auto; padding: 28px 0; scroll-snap-type: x mandatory;
+  position: relative;
+}
+.timeline-rail::-webkit-scrollbar { height: 6px; }
+.timeline-rail::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 99px; }
+.timeline-track {
+  display: flex; gap: 14px; min-width: max-content; padding: 0 4px; position: relative;
+}
+.timeline-track::before {
+  content: ''; position: absolute; left: 24px; right: 24px; top: 70px; height: 2px;
+  background: linear-gradient(90deg,
+    var(--gold), var(--plasma), var(--violet), var(--cyan), var(--blue), var(--ink-3));
+  opacity: 0.55;
+  box-shadow: 0 0 18px rgba(180, 101, 255, 0.4);
+}
+.tl-card {
+  scroll-snap-align: start; flex: 0 0 280px;
+  padding: 24px; padding-top: 96px;
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--void-1);
+  position: relative;
+  transition: border-color 0.25s, transform 0.25s;
+}
+.tl-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--tc, var(--cyan)) 60%, transparent); }
+.tl-card .marker {
+  position: absolute; top: 60px; left: 50%; transform: translateX(-50%);
+  width: 18px; height: 18px; border-radius: 50%;
+  background: var(--void); border: 2px solid var(--tc, var(--cyan));
+  box-shadow: 0 0 14px var(--tc, var(--cyan));
+}
+.tl-card .when {
+  position: absolute; top: 18px; left: 0; right: 0;
+  font-family: var(--mono); font-size: 11px; color: var(--tc, var(--cyan));
+  text-align: center; letter-spacing: 0.06em;
+}
+.tl-card h3 { font-size: 15px; text-align: center; }
+.tl-card p { font-size: 12.5px; text-align: center; }
+.tl-card .epoch {
+  font-family: var(--serif); font-style: italic; font-size: 12.5px; color: var(--tc, var(--cyan));
+  text-align: center; padding-top: 10px; border-top: 1px dashed var(--line); margin-top: 10px;
+}
+
+/* ---------- Theory (M2) ---------- */
+.theory-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+.theory-card {
+  padding: 26px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--violet) 5%, transparent), transparent), var(--void-1);
+  position: relative; overflow: hidden;
+}
+.theory-card::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2px;
+  background: var(--cyan);
+  box-shadow: 0 0 12px var(--cyan);
+}
+.theory-card .index {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.18em; color: var(--cyan);
+  text-transform: uppercase; margin-bottom: 8px;
+}
+.theory-card h3 { font-size: 19px; }
+.theory-card .formula {
+  margin: 12px 0; padding: 12px 16px;
+  background: rgba(180, 101, 255, 0.06);
+  border: 1px solid color-mix(in srgb, var(--violet) 25%, transparent);
+  border-radius: var(--r-sm);
+  font-family: var(--mono); font-size: 13.5px; color: var(--violet-soft);
+  text-align: center;
+  overflow-x: auto;
+  letter-spacing: 0.02em;
+}
+.theory-card p { font-size: 13.5px; }
+
+/* ---------- Paradox lab (M3) ---------- */
+.paradox-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 18px; }
+@media (max-width: 800px) { .paradox-grid { grid-template-columns: 1fr; } }
+.paradox-list {
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--void-1); padding: 8px;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.paradox-item {
+  padding: 14px 18px; border-radius: var(--r-sm);
+  cursor: pointer; transition: all 0.2s;
+  border-left: 2px solid transparent;
+}
+.paradox-item:hover { background: var(--void-2); }
+.paradox-item.active {
+  background: var(--void-2);
+  border-left-color: var(--cyan);
+}
+.paradox-item h3 { font-size: 14px; margin-bottom: 4px; }
+.paradox-item .desc { font-size: 11.5px; color: var(--ink-3); font-family: var(--mono); }
+.paradox-stage {
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--void-1); padding: 28px;
+}
+.paradox-stage h3 { font-size: 22px; }
+.paradox-stage .premise { font-family: var(--serif); font-style: italic; color: var(--violet-soft); font-size: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); margin-bottom: 16px; }
+.paradox-stage p { font-size: 14px; }
+.paradox-stage .what-if-row {
+  display: grid; gap: 8px; margin-top: 18px;
+}
+.what-if-btn {
+  display: flex; align-items: flex-start; gap: 12px; text-align: left;
+  padding: 14px 16px; border-radius: var(--r-sm);
+  border: 1px solid var(--line); background: var(--void-2);
+  color: var(--ink-1); transition: all 0.2s;
+  font-family: var(--sans); font-size: 13.5px;
+}
+.what-if-btn:hover { border-color: var(--cyan); color: var(--cyan-soft); }
+.what-if-btn .num { font-family: var(--mono); font-size: 10.5px; color: var(--cyan); flex: 0 0 auto; }
+.paradox-result {
+  margin-top: 18px; padding: 18px;
+  border-left: 2px solid var(--gold); background: rgba(255, 214, 110, 0.05);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  display: none;
+}
+.paradox-result.shown { display: block; animation: rise 0.3s ease; }
+.paradox-result h4 { color: var(--gold); }
+.paradox-result p { font-size: 13.5px; color: var(--ink-1); margin: 0; font-family: var(--serif); font-style: italic; }
+@keyframes rise { from { transform: translateY(8px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+/* ---------- Wormhole (M4) ---------- */
+.wormhole-stage {
+  position: relative;
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--void); overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+canvas#wormholeCanvas { width: 100%; height: 100%; display: block; }
+.wormhole-overlay {
+  position: absolute; left: 24px; bottom: 24px; right: 24px;
+  display: flex; gap: 18px; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  pointer-events: none;
+}
+.wormhole-overlay > div { pointer-events: auto; }
+.wh-readout {
+  font-family: var(--mono); font-size: 11px; color: var(--cyan);
+  letter-spacing: 0.06em; background: rgba(2,2,10,0.5);
+  padding: 6px 12px; border-radius: 4px; border: 1px solid var(--line-strong);
+}
+.wh-controls { display: flex; gap: 6px; }
+.wh-btn {
+  font-family: var(--mono); font-size: 11px; color: var(--ink-2);
+  padding: 6px 12px; border: 1px solid var(--line-strong); border-radius: 4px;
+  background: rgba(2,2,10,0.5); letter-spacing: 0.06em; text-transform: uppercase;
+}
+.wh-btn:hover, .wh-btn.active { border-color: var(--cyan); color: var(--cyan); }
+
+/* ---------- Time machine studio (M5) ---------- */
+.machines { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.machine-card {
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--mc, var(--cyan)) 5%, transparent), transparent), var(--void-1);
+  border-top: 3px solid var(--mc, var(--cyan));
+  transition: transform 0.25s, box-shadow 0.25s;
+  position: relative; overflow: hidden;
+}
+.machine-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 28px color-mix(in srgb, var(--mc) 14%, transparent);
+}
+.machine-card .label {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.18em;
+  color: var(--mc, var(--cyan)); text-transform: uppercase; margin-bottom: 10px;
+}
+.machine-card h3 { font-size: 19px; }
+.machine-card p { font-size: 13.5px; }
+.machine-card .specs {
+  display: grid; gap: 4px; margin-top: 14px; padding-top: 14px;
+  border-top: 1px dashed var(--line);
+  font-family: var(--mono); font-size: 11px;
+}
+.machine-card .specs span { display: flex; justify-content: space-between; gap: 14px; }
+.machine-card .specs span > strong { color: var(--ink-0); font-weight: 500; }
+.machine-card .specs span > em { color: var(--ink-3); font-style: normal; }
+
+/* ---------- Civilizations (M6) ---------- */
+.civs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.civ-card {
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--void-1);
+  position: relative;
+}
+.civ-card .type {
+  font-family: var(--display); font-size: 12px; letter-spacing: 0.2em;
+  color: var(--gold); margin-bottom: 8px; text-transform: uppercase;
+}
+.civ-card h3 { font-size: 18px; }
+.civ-card p { font-size: 13.5px; }
+.civ-card .scope {
+  font-family: var(--serif); font-style: italic; color: var(--cyan-soft);
+  font-size: 13.5px; padding-top: 10px; border-top: 1px dashed var(--line); margin-top: 10px;
+}
+
+/* ---------- Multiverse (M7) ---------- */
+.multiverse-stage {
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--void); overflow: hidden;
+  position: relative; min-height: 480px;
+}
+#multiverseSvg { width: 100%; height: 100%; min-height: 480px; display: block; cursor: crosshair; }
+.multiverse-controls {
+  position: absolute; top: 16px; right: 16px;
+  display: flex; gap: 6px; z-index: 2;
+}
+
+/* ---------- Warfare (M8) ---------- */
+.warfare-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.warfare-card {
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: linear-gradient(160deg, rgba(255, 95, 162, 0.06), transparent), var(--void-1);
+}
+.warfare-card .type {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.18em;
+  color: var(--plasma); text-transform: uppercase; margin-bottom: 8px;
+}
+.warfare-card h3 { font-size: 17px; }
+.warfare-card p { font-size: 13.5px; }
+.warfare-card .severity {
+  font-family: var(--mono); font-size: 11px; color: var(--gold);
+  margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line);
+}
+
+/* ---------- Philosophy (M9) ---------- */
+.phil-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.phil-card {
+  padding: 26px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--void-1);
+}
+.phil-card .school {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.18em;
+  color: var(--violet); text-transform: uppercase; margin-bottom: 8px;
+}
+.phil-card h3 { font-size: 18px; }
+.phil-card .question {
+  font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--violet-soft);
+  padding: 10px 0; border-bottom: 1px solid var(--line); margin-bottom: 12px;
+}
+.phil-card p { font-size: 13.5px; }
+
+/* ---------- Calculators (M10) ---------- */
+.calcs { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+.calc-card {
+  padding: 26px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--void-1);
+}
+.calc-card h3 { font-size: 17px; }
+.calc-card .tagline { font-family: var(--mono); font-size: 11px; color: var(--ink-3); margin-bottom: 14px; letter-spacing: 0.06em; }
+.calc-input {
+  display: flex; align-items: center; gap: 10px; margin: 10px 0;
+}
+.calc-input label {
+  flex: 0 0 90px; font-family: var(--mono); font-size: 11px; color: var(--ink-2);
+  letter-spacing: 0.06em;
+}
+.calc-input input[type="range"] {
+  flex: 1; accent-color: var(--cyan);
+  background: var(--void-2);
+}
+.calc-input input[type="number"] {
+  width: 90px; padding: 6px 10px;
+  background: var(--void-2); border: 1px solid var(--line-strong);
+  color: var(--ink-0); border-radius: var(--r-sm);
+  font-family: var(--mono); font-size: 13px;
+}
+.calc-input input:focus { outline: none; border-color: var(--cyan); }
+.calc-input .unit { font-family: var(--mono); font-size: 11px; color: var(--ink-3); width: 40px; }
+.calc-output {
+  margin-top: 16px; padding: 16px;
+  background: rgba(0, 240, 255, 0.05);
+  border: 1px solid color-mix(in srgb, var(--cyan) 30%, transparent);
+  border-radius: var(--r-sm);
+}
+.calc-output .key {
+  font-family: var(--mono); font-size: 11px; color: var(--cyan); letter-spacing: 0.1em;
+  margin-bottom: 6px; text-transform: uppercase;
+}
+.calc-output .val {
+  font-family: var(--display); font-weight: 500; font-size: 26px; color: var(--ink-0);
+  letter-spacing: 0.04em;
+}
+.calc-output .val small { font-family: var(--mono); font-size: 12px; color: var(--ink-2); margin-left: 8px; font-weight: 400; }
+
+/* ---------- Archive (M11) ---------- */
+.archive-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.archive-card {
+  padding: 22px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--void-1);
+}
+.archive-card .stamp {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.16em;
+  color: var(--gold); text-transform: uppercase; margin-bottom: 8px;
+  display: flex; justify-content: space-between;
+}
+.archive-card h3 { font-size: 16px; font-family: var(--display); letter-spacing: 0.05em; }
+.archive-card p { font-size: 13px; }
+
+/* ---------- Story generator ---------- */
+.gen-stage {
+  padding: 32px; border: 1px solid var(--line-strong); border-radius: var(--r-lg);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--violet) 5%, transparent), transparent), var(--void-1);
+}
+.gen-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 20px 0; }
+.gen-dim {
+  padding: 14px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--void);
+}
+.gen-dim h4 { color: var(--cyan); margin-bottom: 8px; }
+.gen-options { display: flex; flex-wrap: wrap; gap: 6px; }
+.gen-opt {
+  padding: 4px 10px; font-size: 11.5px;
+  border: 1px solid var(--line-strong); border-radius: var(--r-sm);
+  background: transparent; color: var(--ink-2);
+  font-family: var(--mono);
+  transition: all 0.18s;
+}
+.gen-opt:hover { border-color: var(--cyan); color: var(--ink-0); }
+.gen-opt.active { background: var(--cyan); border-color: var(--cyan); color: var(--void); font-weight: 600; }
+.gen-result {
+  margin-top: 22px; padding: 28px;
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--void); display: none;
+}
+.gen-result.shown { display: block; animation: rise 0.4s ease; }
+.gen-result h4 { color: var(--gold); }
+.gen-result .narrative {
+  font-family: var(--serif); font-style: italic; font-size: 18px;
+  color: var(--ink-0); line-height: 1.55; margin: 0;
+}
+.gen-result .stamp {
+  font-family: var(--mono); font-size: 10.5px; color: var(--ink-3);
+  margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line);
+  letter-spacing: 0.06em; text-transform: uppercase;
+}
+
+/* ---------- FAQ ---------- */
+.faqs { max-width: 880px; margin: 0 auto; }
+.faq { border-bottom: 1px solid var(--line); padding: 22px 0; }
+.faq summary {
+  list-style: none; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  font-family: var(--display); font-weight: 500; font-size: 17px; color: var(--ink-0);
+  letter-spacing: 0.04em; text-transform: uppercase;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: '+'; font-family: var(--mono); font-size: 22px; color: var(--cyan);
+  transition: transform 0.3s;
+}
+.faq[open] summary::after { transform: rotate(45deg); }
+.faq .ans { padding-top: 12px; color: var(--ink-2); font-size: 14.5px; line-height: 1.7; font-family: var(--serif); font-weight: 400; }
+
+/* ---------- Footer ---------- */
+footer {
+  border-top: 1px solid var(--line); padding: 56px 24px 36px; margin-top: 60px;
+  background: rgba(2, 2, 10, 0.6);
+}
+.foot-grid {
+  max-width: var(--max); margin: 0 auto;
+  display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 36px;
+}
+@media (max-width: 800px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 500px) { .foot-grid { grid-template-columns: 1fr; } }
+footer h5 { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-2); font-family: var(--mono); font-weight: 500; margin: 0 0 12px; }
+footer ul { list-style: none; padding: 0; margin: 0; }
+footer li { margin-bottom: 7px; }
+footer a { color: var(--ink-2); font-size: 13.5px; }
+footer a:hover { color: var(--cyan); }
+.foot-bottom {
+  max-width: var(--max); margin: 36px auto 0; padding-top: 22px;
+  border-top: 1px solid var(--line);
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+  font-size: 11px; color: var(--ink-3); font-family: var(--mono); letter-spacing: 0.08em;
+}
+
+/* ---------- Cinematic mode ---------- */
+body.cinematic { background: #000; }
+body.cinematic .nav { display: none; }
+body.cinematic section:not(.hero) { padding-top: 70px; padding-bottom: 70px; }
+body.cinematic canvas#blackhole { filter: blur(0.2px) saturate(135%) brightness(1.1); }
+body.cinematic .hero { min-height: 100vh; }
+body.cinematic .hero h1 { font-size: clamp(48px, 8vw, 100px); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+
+<div class="bg-field" aria-hidden="true"></div>
+<canvas id="starfield" aria-hidden="true"></canvas>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="glyph"></span>
+      <span>CHRONO VOID</span>
+    </a>
+    <div class="nav-links">
+      <a href="#timeline">Timeline</a>
+      <a href="#theory">Theory</a>
+      <a href="#paradox">Paradox</a>
+      <a href="#wormhole">Wormhole</a>
+      <a href="#machines">Machines</a>
+      <a href="#civilizations">Civilizations</a>
+      <a href="#multiverse">Multiverse</a>
+      <a href="#warfare">Warfare</a>
+      <a href="#philosophy">Philosophy</a>
+      <a href="#calculators">Calculators</a>
+      <a href="#archive">Archive</a>
+      <a href="#story">Generator</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <button class="cinema-toggle" id="cinemaToggle">Cinema</button>
+  </div>
+</nav>
+
+<a id="top"></a>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <canvas id="blackhole"></canvas>
+  <div class="hero-inner">
+    <div class="hero-badge"><span class="glyph"></span><span>Cycle 13.8B · Heat-death horizon: 10¹⁰⁶ years</span></div>
+    <h1>Time is not what humanity <em>thinks it is</em>.</h1>
+    <p class="subtitle">A cinematic archive of time travel, recovered from a far-future humanity that learned how — and what it cost. Physics, paradoxes, machines, civilizations, multiverses, and the philosophy under all of it.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#timeline">Enter the archive <span class="arrow">→</span></a>
+      <a class="btn btn-ghost" href="#calculators">Run the calculators</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MANIFESTO ============ -->
+<section id="manifesto">
+  <div class="wrap">
+    <div class="thesis-cols">
+      <div>
+        <span class="eyebrow">Manifesto · 0.0</span>
+        <blockquote class="manifesto">A clock is not time. A calendar is not history. The arrow is not a guarantee.</blockquote>
+      </div>
+      <div>
+        <p class="lede">Most of what humans call time is the felt motion of one observer through one slice of spacetime. The full picture — relativity, quantum decoherence, entropy, gravitational dilation, closed timelike curves, the cosmological constant — is stranger, more local, and more contingent than the everyday picture suggests. Chrono Void is not a prediction. It is an inventory: the physics, the paradoxes, the machines that have not been built, the civilizations that might one day build them, and the philosophy that has been arguing about all of it for three thousand years.</p>
+        <div class="thesis-grid">
+          <div class="pillar"><h4>No global now</h4><p>Simultaneity is observer-relative. There is no single present everywhere.</p></div>
+          <div class="pillar"><h4>Time has direction</h4><p>The arrow comes from entropy, not from physics' equations.</p></div>
+          <div class="pillar"><h4>Motion is gravity</h4><p>Speed and gravity bend time identically. Both have been measured.</p></div>
+          <div class="pillar"><h4>Causality is local</h4><p>Information cannot travel faster than light, but the geometry of spacetime can.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ M1 — TIMELINE ============ -->
+<section id="timeline">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">I</span><span>Humanity Timeline Engine</span></div>
+      <h2>From the Big Bang to the <em>heat death</em>.</h2>
+      <p class="lede">Read horizontally as a single deep-time spine. Time on the rail is logarithmic — equal screen distance covers vastly different durations as you pass present-day. Each card is one entered state of the universe; the next state always arrives, eventually.</p>
+    </div>
+    <div class="timeline-rail">
+      <div class="timeline-track" id="timelineTrack"></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ M2 — THEORY ============ -->
+<section id="theory">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">II</span><span>Time Travel Theory Engine</span></div>
+      <h2>Seven theorems the universe <em>refuses to break</em>.</h2>
+      <p class="lede">Each module is a load-bearing piece of physics that any time-travel claim has to negotiate with. None of these is a workshop manual. All of them are the constraints inside which any working machine would have to operate.</p>
+    </div>
+    <div class="theory-grid" id="theoryGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ M3 — PARADOX LAB ============ -->
+<section id="paradox">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">III</span><span>Paradox Simulation Lab</span></div>
+      <h2>Five paradoxes. Five <em>different worlds</em>.</h2>
+      <p class="lede">Pick any paradox on the left. The stage on the right will set up the premise — then offer three "what-if" forks. Each fork commits to one resolution: many-worlds branching, Novikov self-consistency, Hawking chronology protection, or an explicit causal collapse. The narrative under each is what that physics implies.</p>
+    </div>
+    <div class="paradox-grid">
+      <div class="paradox-list" id="paradoxList"></div>
+      <div class="paradox-stage" id="paradoxStage"></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ M4 — WORMHOLE ============ -->
+<section id="wormhole">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">IV</span><span>Wormhole Visualization</span></div>
+      <h2>An Einstein-Rosen bridge, <em>seen from inside</em>.</h2>
+      <p class="lede">A canvas tunnel approximating the optical experience of falling through a traversable wormhole — concentric rings of curved spacetime receding into the throat, the far mouth bending light around itself. The readout below the tunnel updates with the radius and the negative energy density required to keep the throat open under the Morris-Thorne metric.</p>
+    </div>
+    <div class="wormhole-stage">
+      <canvas id="wormholeCanvas"></canvas>
+      <div class="wormhole-overlay">
+        <div class="wh-readout" id="whReadout">throat r: 1.0 km · ρ_exotic: −2.4 × 10¹⁹ J/m³</div>
+        <div class="wh-controls">
+          <button class="wh-btn" data-throat="0.1">0.1 km</button>
+          <button class="wh-btn active" data-throat="1.0">1 km</button>
+          <button class="wh-btn" data-throat="10">10 km</button>
+          <button class="wh-btn" data-throat="100">100 km</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ M5 — MACHINES ============ -->
+<section id="machines">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">V</span><span>Time Machine Design Studio</span></div>
+      <h2>Five machines that <em>could in principle</em> exist.</h2>
+      <p class="lede">Each is consistent with general relativity as currently understood. Each requires either exotic matter, energy budgets that exceed the entire observable universe's mass-energy, or both. Read the spec sheet. The point is not "would it work" — the point is what the universe demands of any civilization that wants to try.</p>
+    </div>
+    <div class="machines" id="machineGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ M6 — CIVILIZATIONS ============ -->
+<section id="civilizations">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">VI</span><span>Civilization Scale Time Models</span></div>
+      <h2>Kardashev wrote down <em>energy</em>. Time is the second axis.</h2>
+      <p class="lede">A civilization able to bend the temporal axis is a different category of thing from a civilization able to harvest its star. The two often correlate — gravity, mass, and energy are deeply entangled — but a civilization can run far ahead in one and lag in the other. Five tiers, each defined by what the species can do to its own clock.</p>
+    </div>
+    <div class="civs" id="civGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ M7 — MULTIVERSE ============ -->
+<section id="multiverse">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">VII</span><span>Multiverse Generator</span></div>
+      <h2>Click a node to <em>fork a world</em>.</h2>
+      <p class="lede">An interactive Everett-style branching tree, drawn live in SVG. Each click forks the selected node into two child universes with subtly different physical constants. The tree never collapses; the instance you started with is still there, in the canvas, somewhere.</p>
+    </div>
+    <div class="multiverse-stage">
+      <div class="multiverse-controls">
+        <button class="wh-btn" id="mvReset">Reset</button>
+        <button class="wh-btn" id="mvAuto">Auto-fork</button>
+      </div>
+      <svg id="multiverseSvg" viewBox="0 0 1200 480" xmlns="http://www.w3.org/2000/svg"></svg>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ M8 — WARFARE ============ -->
+<section id="warfare">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">VIII</span><span>Temporal Warfare</span></div>
+      <h2>If history is editable, what does <em>defence</em> look like?</h2>
+      <p class="lede">A speculative threat catalog: not a manual, an inventory. If a civilization could rewrite causal history at modest cost, it would face new doctrines — temporal espionage, retroactive sabotage, entropy weapons, fragmentation events. Five archetypes, each with a notional severity index.</p>
+    </div>
+    <div class="warfare-grid" id="warfareGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ M9 — PHILOSOPHY ============ -->
+<section id="philosophy">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">IX</span><span>Time Philosophy Engine</span></div>
+      <h2>Six schools that have been arguing for <em>three millennia</em>.</h2>
+      <p class="lede">Time is the oldest question in philosophy that has never been retired. It survived Aristotle, Augustine, Kant, McTaggart, and Einstein. Each school below has a frame in which time travel is either trivial, impossible, or a category error.</p>
+    </div>
+    <div class="phil-grid" id="philGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ M10 — CALCULATORS ============ -->
+<section id="calculators">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">X</span><span>Interactive Calculators</span></div>
+      <h2>Four physics tools, <em>running locally</em>.</h2>
+      <p class="lede">Real formulas. No remote calls. Move the sliders to feel where the numbers go non-linear. Below 70% of c the dilation is mild; above 99% it is brutal. Below the Schwarzschild radius the geometry stops being a coordinate system at all.</p>
+    </div>
+    <div class="calcs" id="calcsGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ M11 — ARCHIVE ============ -->
+<section id="archive">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">XI</span><span>Knowledge Archive</span></div>
+      <h2>Eight entries from the <em>recovered files</em>.</h2>
+      <p class="lede">Half are real scientific or philosophical references. Half are from the in-universe archive — a fictional far-future humanity's notes on what worked and what cost what. Filed alphabetically; the timestamps are deliberately ambiguous.</p>
+    </div>
+    <div class="archive-grid" id="archiveGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ STORY GENERATOR ============ -->
+<section id="story">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Story Generator</span>
+      <h2>Three knobs. <em>One short story</em>.</h2>
+      <p class="lede">Select a mood, an era, and a paradox class. The generator assembles a deterministic short story from local templates — no remote AI is called. Use it as a writing prompt or a thought experiment.</p>
+    </div>
+    <div class="gen-stage">
+      <div class="gen-grid" id="genDims"></div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+        <button class="btn btn-primary" id="genBtn"><span>Generate</span><span class="arrow">→</span></button>
+        <button class="btn btn-ghost" id="genReset">Reset</button>
+      </div>
+      <div class="gen-result" id="genResult"></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Honest answers, including the <em>uncomfortable ones</em>.</h2>
+    </div>
+    <div class="faqs" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="brand" style="margin-bottom: 14px;">
+        <span class="glyph"></span>
+        <span>CHRONO VOID</span>
+      </div>
+      <p style="font-size:13.5px; max-width: 50ch; color: var(--ink-2); font-family: var(--serif); font-style: italic;">A cinematic archive of time travel — physics, paradoxes, machines, civilizations, multiverses, and the philosophy under all of it. Filed at the edge of the observable universe.</p>
+    </div>
+    <div>
+      <h5>Read</h5>
+      <ul>
+        <li><a href="#theory">Theory</a></li>
+        <li><a href="#paradox">Paradoxes</a></li>
+        <li><a href="#machines">Machines</a></li>
+        <li><a href="#philosophy">Philosophy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Run</h5>
+      <ul>
+        <li><a href="#wormhole">Wormhole</a></li>
+        <li><a href="#multiverse">Multiverse</a></li>
+        <li><a href="#calculators">Calculators</a></li>
+        <li><a href="#story">Story generator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>About</h5>
+      <ul>
+        <li><a href="https://psyverse.fun" target="_blank" rel="noopener">Psyverse</a></li>
+        <li><a href="https://github.com/gewenbo888/chrono-void" target="_blank" rel="noopener">Source</a></li>
+        <li><span>Public-interest, non-commercial</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 · CHRONO VOID</span>
+    <span>Static · no backend · no remote AI</span>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   CHRONO VOID — single-file static archive
+   ============================================================ */
+
+/* ---------- DATA ---------- */
+
+const TIMELINE = [
+  { color:'#ffd66e', when:'t = 0', t:'Big Bang',         body:'A region the size of a proton begins expanding. Spacetime itself is created.', epoch:'Singularity' },
+  { color:'#ff5fa2', when:'10⁻³⁶ s', t:'Inflation',     body:'Exponential expansion smooths the universe; the first density fluctuations are seeded.', epoch:'Inflaton field' },
+  { color:'#b465ff', when:'10⁻⁶ s',  t:'Quark epoch',    body:'Quarks and gluons free; they will confine into hadrons in a hundred microseconds.', epoch:'Quark-gluon plasma' },
+  { color:'#7af3ff', when:'~3 min',  t:'Nucleosynthesis',body:'The first nuclei: hydrogen, helium, traces of lithium. Cosmic chemistry is set.', epoch:'Light nuclei' },
+  { color:'#00f0ff', when:'380 ka',  t:'Recombination',  body:'Plasma cools to neutral atoms; the universe becomes transparent. CMB departs.', epoch:'Neutral atoms' },
+  { color:'#4a5cff', when:'~200 Myr',t:'First stars',    body:'Gravity collapses the densest H/He clouds. Heavy elements begin to be made.', epoch:'Stellar plasma' },
+  { color:'#ffd66e', when:'~9 Gyr',  t:'Solar system',   body:'A spinning disk collapses into the Sun, eight planets, and us, eventually.', epoch:'Planetary matter' },
+  { color:'#7af3ff', when:'13.8 Gyr',t:'You are here',   body:'A subset of biological matter on one planet writes physics in the medium of language.', epoch:'Neural matter' },
+  { color:'#00f0ff', when:'+10⁵ yr', t:'Type-I',         body:'Civilization manages a planet\'s climate, energy, and biosphere as a single system.', epoch:'Planetary control' },
+  { color:'#b465ff', when:'+10⁶ yr', t:'Type-II',        body:'Civilization harvests its star. Kardashev II, with corresponding moral surface area.', epoch:'Star engineering' },
+  { color:'#ff5fa2', when:'+10⁹ yr', t:'Type-III',       body:'Galaxy-scale infrastructure. The first civilizations to attempt time engineering live here.', epoch:'Galactic substrate' },
+  { color:'#ffd66e', when:'+10¹² yr',t:'Stelliferous end',body:'Star formation slows to nothing; the long quiet begins. Black holes inherit the universe.', epoch:'Last stars' },
+  { color:'#4a5cff', when:'+10⁴⁰ yr',t:'Black hole era', body:'Only black holes remain, slowly evaporating via Hawking radiation.', epoch:'Hawking decay' },
+  { color:'#4a4870', when:'+10¹⁰⁶ yr',t:'Heat death',     body:'Maximum entropy. No gradients, no work, no further events. Time, in any meaningful sense, is over.', epoch:'Thermodynamic equilibrium' }
+];
+
+const THEORY = [
+  { idx:'01', t:'Special Relativity',
+    formula:'Δt\u2032 = Δt / √(1 − v²/c²)',
+    body:'Move at any non-zero velocity and your clock ticks slower than a stationary observer\'s. The effect is symmetric, not psychological, and has been measured to a part in 10¹⁵ on jet aircraft and atomic clocks.' },
+  { idx:'02', t:'General Relativity',
+    formula:'G_μν + Λg_μν = (8πG/c⁴) T_μν',
+    body:'Mass and energy bend spacetime; what we call gravity is the geodesic motion of objects through that curvature. Time itself runs slower deep in a gravity well — by 38 microseconds per day at GPS satellite altitude.' },
+  { idx:'03', t:'Quantum Time',
+    formula:'iℏ ∂|ψ⟩/∂t = Ĥ|ψ⟩',
+    body:'In quantum mechanics, time is a parameter, not an operator. The Schrödinger equation propagates a state forward; "time" enters as the variable along which the wavefunction evolves.' },
+  { idx:'04', t:'Closed Timelike Curves',
+    formula:'∮ dτ : closed in spacetime',
+    body:'GR permits, on paper, paths through spacetime that loop back to their own past. The Gödel rotating universe, Kerr black holes, and Tipler cylinders all admit them. Whether quantum gravity also admits them is open.' },
+  { idx:'05', t:'Entropy & the Arrow',
+    formula:'dS / dt ≥ 0',
+    body:'Time has a preferred direction not because the equations of physics do — most of them are time-reversal symmetric — but because entropy was extraordinarily low at the Big Bang and has been rising ever since.' },
+  { idx:'06', t:'Multiverse',
+    formula:'|Ψ⟩ = Σᵢ cᵢ|ψᵢ⟩',
+    body:'Everett\'s "many-worlds" reading of quantum mechanics treats every measurement as a branching of the universal wavefunction. No collapse; no privileged outcome. The universe is the entire superposition.' },
+  { idx:'07', t:'Causality & Retrocausality',
+    formula:'P(future | past) ≠ P(past | future)',
+    body:'Standard physics is causal: signals travel forward in time at no greater than c. Some interpretations (transactional QM, Aharonov\'s "two-state vector") allow retrocausal influences without permitting macroscopic signalling.' }
+];
+
+const PARADOXES = [
+  { id:'grandfather', en:{ t:'Grandfather Paradox',
+    desc:'Travel back. Prevent your own birth.',
+    premise:'You travel to 1920 and prevent your grandfather from meeting your grandmother.',
+    forks:[
+      { txt:'Many-worlds resolution', body:'You enter a branch in which your grandfather never married. You exist; that branch\'s "you" never does. You can return to your branch, or you cannot. The local physics has been preserved at the cost of one universe.' },
+      { txt:'Novikov self-consistency', body:'Some random factor — a slipped foot, a misheard remark, a fortunate cab — quietly prevents you from changing the past. Probability conspires to keep the timeline self-consistent. You meet your grandfather and somehow contribute to your own birth.' },
+      { txt:'Causal collapse', body:'The attempt is unstable. As you reach the past, the local quantum vacuum decoheres into a higher-energy phase. The grandfather lives; the universe ends. The chronology protection conjecture, in its harsh reading.' }
+    ] } },
+  { id:'bootstrap', en:{ t:'Bootstrap Paradox',
+    desc:'An object with no origin in time.',
+    premise:'You receive a Shakespeare folio, take it back to 1602, and hand it to Shakespeare, who copies it. The folio has no author.',
+    forks:[
+      { txt:'Self-consistent loop', body:'Novikov physics is fine with this. The information has no first author; the loop is its own origin. Mathematically clean, philosophically vertiginous.' },
+      { txt:'Information ex nihilo', body:'The second law objects: information was created without entropy increase. In some readings the loop slowly drains energy from the surrounding universe to cover the cost.' },
+      { txt:'Branch reset', body:'The handoff branches the universe; the branch that receives the folio differs from the branch that originally created it. There is always an author somewhere upstream of every branch.' }
+    ] } },
+  { id:'predest', en:{ t:'Predestination Paradox',
+    desc:'Your trip back makes the past you remember.',
+    premise:'You go back to prevent a fire. Your candle starts it.',
+    forks:[
+      { txt:'Closed loop', body:'You were always there. Your future memory of the past is correct; your past actions caused exactly the future you came from. Free will is not removed, but it has been rebound into a fixed shape.' },
+      { txt:'Branching attempt', body:'A new branch forks: in it, you arrive but a small variation prevents the candle. The original branch (with the fire) still exists, behind you. Two universes, both consistent.' },
+      { txt:'Block-universe view', body:'There is no "going back" — past and future co-exist as a four-dimensional manifold. Your motion through it is a worldline, not an intervention. The fire is a fact of the manifold. The question dissolves.' }
+    ] } },
+  { id:'duplicate', en:{ t:'Timeline Duplication',
+    desc:'Two of you, both real.',
+    premise:'You travel from 2030 to 2020 and meet your past self. Both of you are continuous, conscious, and have memories.',
+    forks:[
+      { txt:'Both legitimate', body:'GR has no preference. Both worldlines are continuous; both selves are real. Identity is local, not global. Some philosophers will object; physics will not.' },
+      { txt:'Older subsumes', body:'The older self carries the memories that include this meeting; the younger does not yet. As they continue forward, the younger\'s memories will eventually align — at which point the question of "which is the original" becomes ill-posed.' },
+      { txt:'Quantum-no-cloning', body:'A precise read of quantum no-cloning bans exact duplication of arbitrary states. The two selves cannot be exactly identical — they are at best high-fidelity copies, drifting from the moment of duplication.' }
+    ] } },
+  { id:'collapse', en:{ t:'Causal Collapse',
+    desc:'Cascading retroactive change.',
+    premise:'A change far in the past propagates forward and rewrites the universe you came from.',
+    forks:[
+      { txt:'Smooth rewrite', body:'The new history overwrites the old. You return to a different 2030. Your memories from the old timeline are residual artifacts — they will fade or, in some readings, become unverifiable.' },
+      { txt:'Chronology protection', body:'The universe will not allow it. Hawking\'s conjecture: any closed timelike curve that would generate a paradox is destabilized by quantum vacuum fluctuations diverging at the boundary. Retrochange is forbidden by the local geometry.' },
+      { txt:'Branch protection', body:'Many-worlds takes the heat off: the change forks a new branch. The old timeline persists, untouched. There is no rewriting because there are no overwrites — only additions.' }
+    ] } }
+];
+
+const MACHINES = [
+  { color:'#ffd66e',
+    label:'Wormhole · Morris-Thorne',
+    t:'Traversable wormhole',
+    body:'A short-cut through spacetime, held open with exotic matter (negative energy density). Math by Morris and Thorne (1988); the engineering is many orders of magnitude beyond any known process.',
+    specs:[
+      ['Throat radius','1 km'],
+      ['Negative energy req.','−10¹⁹ J/m³'],
+      ['Energy budget','~Jovian mass-energy'],
+      ['Causality','can produce CTCs']
+    ] },
+  { color:'#b465ff',
+    label:'Black hole · Tipler',
+    t:'Tipler cylinder',
+    body:'An infinite, dense, rapidly rotating cylinder. Frame-dragging produces closed timelike curves outside the horizon. Tipler (1974); Hawking immediately objected on energy grounds.',
+    specs:[
+      ['Length','infinite'],
+      ['Density','nuclear+'],
+      ['Rotation','> ½ c at surface'],
+      ['Existence','disputed in finite case']
+    ] },
+  { color:'#00f0ff',
+    label:'Rotation · Kerr',
+    t:'Rotating black-hole mouth',
+    body:'A spinning Kerr black hole has an inner Cauchy horizon beyond which closed timelike curves exist. A civilization at Type-III could, in principle, navigate a careful approach. The known instability of the inner horizon is the open problem.',
+    specs:[
+      ['Mass','> 10⁶ M☉'],
+      ['Spin','near extremal a/M ≈ 1'],
+      ['Hazard','spaghettification'],
+      ['Stability','marginal']
+    ] },
+  { color:'#ff5fa2',
+    label:'Casimir · vacuum engineering',
+    t:'Quantum vacuum reactor',
+    body:'A small quantity of measurable negative energy density between Casimir plates. Real but tiny. To scale to wormhole-supporting magnitudes you need exotic-matter quantities equivalent to converting a small moon entirely into Casimir geometry.',
+    specs:[
+      ['Plate gap','< 100 nm'],
+      ['Energy density','−10⁻⁶ J/m³'],
+      ['Scaling','impractical'],
+      ['Mechanism','well-understood']
+    ] },
+  { color:'#4a5cff',
+    label:'Alcubierre · warp metric',
+    t:'Warp drive',
+    body:'A bubble of contracted spacetime ahead and expanded behind, ferrying a flat region within. Alcubierre (1994). Apparent FTL without local FTL motion. Recent work by White et al. has slightly reduced the energy budget but not made it tractable.',
+    specs:[
+      ['Bubble radius','100 m'],
+      ['Energy req.','was: total mass-energy of universe; now: ~Jupiter'],
+      ['Direction','one-way (so far)'],
+      ['Detectability','high; visible spectra']
+    ] }
+];
+
+const CIVS = [
+  { type:'Tier 0', t:'Pre-temporal', body:'A civilization can measure time accurately but cannot manipulate it beyond the trivial gravitational well. Earth circa 2026 lives here.', scope:'planetary clocks' },
+  { type:'Tier I', t:'Planetary chronos', body:'Civilization can orchestrate planetary climate, biosphere, and information networks as a single coherent temporal system. Long-term planning becomes a public good.', scope:'planet-wide coordination' },
+  { type:'Tier II', t:'Stellar chronos', body:'A civilization that can shepherd the relativistic effects of its own star — modify orbits, shield from cosmic-ray bursts, slow biological time across millions for interstellar voyages.', scope:'star-system' },
+  { type:'Tier III', t:'Galactic chronos', body:'A civilization that has consolidated its galaxy. The first plausible candidate for actual time-engineering. Black hole engines, Penrose extraction, cosmic-string telephones across thousand-light-year baselines.', scope:'galactic substrate' },
+  { type:'Tier IV', t:'Universal chronos', body:'A civilization that operates across multiple Hubble volumes; manipulates inflationary topology; possibly manufactures pocket universes whose interiors run on different metrics.', scope:'pan-cosmic' },
+  { type:'Tier ∞', t:'Post-temporal intelligence', body:'A computational civilization that has migrated out of biological substrates entirely. Subjective time is decoupled from physical time. To them, "time travel" may be the wrong question — they live in a different relation to the variable.', scope:'beyond temporal embedding' }
+];
+
+const WARFARE = [
+  { type:'Reconnaissance', t:'Temporal espionage', body:'Reading the past is far cheaper than rewriting it. A civilization that can drop quantum sensors into the local light cone\'s past gathers extraordinary intelligence advantages without breaking causality.', severity:'Severity 02 / 10 — low kinetic, high strategic' },
+  { type:'Sabotage', t:'Retroactive disruption', body:'Slight pre-event interventions — engineered "coincidences" — shift the probability of disasters. Hard to attribute, easy to deny, and immune to most forensic timelines.', severity:'Severity 06 / 10 — undetectable in real time' },
+  { type:'Identity', t:'Worldline assassination', body:'Targeted modification of a single individual\'s causal lineage: birth conditions, formative meetings, surviving illnesses. Eliminating a person without anyone in the resulting timeline ever knowing they existed.', severity:'Severity 07 / 10 — moral horizon-violating' },
+  { type:'Information', t:'Entropy weapons', body:'Locally accelerating thermodynamic decay — a slow patch of higher-than-ambient entropy that, integrated over decades, ages cities. The targets do not realise they are dying for years.', severity:'Severity 09 / 10 — civilization-scale risk' },
+  { type:'Reality', t:'Fragmentation events', body:'A weaponised many-worlds branching event: forcing a population to split into thousands of micro-branches, each progressively diverging. The shared reality dissolves; no single side is conclusively defeated.', severity:'Severity 10 / 10 — terminal to coherent civilization' }
+];
+
+const PHIL = [
+  { school:'Presentism', t:'Only the present is real.', q:'If only "now" exists, what is travel into the past travel into?', body:'A long lineage from Augustine through John Bigelow argues that past and future are not anywhere; they are merely descriptions of the present that has-been or will-be. Time travel becomes a category error in this frame.' },
+  { school:'Eternalism', t:'Past, present, future all equally real.', q:'If the future already exists, in what sense are choices free?', body:'Special relativity embarrasses presentism: simultaneity is observer-relative, so what counts as "now" depends on motion. Eternalism (the block universe) says the four-dimensional manifold simply is. Time travel becomes geometrically respectable.' },
+  { school:'Determinism', t:'Every event is fixed by prior causes.', q:'Is your reading of this sentence inevitable, or could you have not?', body:'Laplace\'s demon, given the state of every particle, would predict every event including this one. Modern physics complicates the demon (quantum indeterminacy) without exorcising it (decoherence and decoherence-based determinism).' },
+  { school:'Eternal Recurrence', t:'Every state will repeat.', q:'Could you live this life — exactly this — an infinite number of times?', body:'Nietzsche\'s thought experiment: would you accept a life that recurs identically forever? Recently revived by Poincaré recurrence in cosmology (in a finite-state universe, given enough time, every state recurs).' },
+  { school:'Simulation', t:'Reality is computed.', q:'If you are inside a simulation, what does its outer time mean?', body:'Bostrom\'s 2003 argument places non-zero credence on us being inside a simulation. In that frame, "the past" is whatever the simulator stored or recomputed. Time travel becomes an interface affordance, not a physics question.' },
+  { school:'Process philosophy', t:'Reality is becoming.', q:'Is the universe a noun or a verb?', body:'Whitehead, Bergson, and successors hold that the deep grain of reality is process — events, not things. Time is the inner texture of becoming itself. Time travel, on this view, is a confused attempt to externalise an experience that is constitutive of being.' }
+];
+
+const CALCS = [
+  { id:'dilation', t:'Time dilation (special relativity)', tagline:'enter velocity, see how slowly your clock runs',
+    inputs: [{ id:'v', label:'velocity', min:0, max:99.99, step:0.01, val:50, unit:'%c' }],
+    compute: ({v}) => {
+      const beta = v / 100;
+      const gamma = 1 / Math.sqrt(1 - beta*beta);
+      return { key:'γ factor / dilated time per local second', val: gamma.toFixed(4), unit:`× — your 1 s = ${gamma.toFixed(3)} s observer` };
+    } },
+  { id:'gravity', t:'Gravitational time dilation', tagline:'time runs slower deep in a gravity well',
+    inputs: [
+      { id:'M', label:'mass', min:0.01, max:10, step:0.01, val:1, unit:'M☉' },
+      { id:'r', label:'radius', min:1, max:1000, step:1, val:100, unit:'km' }
+    ],
+    compute: ({M, r}) => {
+      const Msun = 1.989e30;
+      const G = 6.674e-11;
+      const c = 2.998e8;
+      const rs = (2 * G * M * Msun) / (c*c); // Schwarzschild radius in m
+      const rMet = r * 1000; // km → m
+      let factor;
+      if (rMet <= rs) factor = 0;
+      else factor = Math.sqrt(1 - rs/rMet);
+      return { key:'τ at surface / τ at infinity', val: factor.toFixed(4), unit:`× — Schwarzschild r = ${(rs/1000).toFixed(2)} km` };
+    } },
+  { id:'wormhole', t:'Wormhole exotic-energy budget', tagline:'how much negative energy keeps the throat open',
+    inputs: [{ id:'r', label:'throat r', min:0.001, max:1000, step:0.001, val:1, unit:'km' }],
+    compute: ({r}) => {
+      const c = 2.998e8;
+      const G = 6.674e-11;
+      const rMet = r * 1000;
+      // ρ_exotic ~ -c⁴ / (8πG · r²) order-of-magnitude
+      const rho = -(Math.pow(c, 4)) / (8 * Math.PI * G * rMet * rMet);
+      return { key:'required exotic energy density', val: rho.toExponential(2), unit:`J/m³` };
+    } },
+  { id:'age', t:'Future age projector', tagline:'travel near c — return to find Earth has aged',
+    inputs: [
+      { id:'v', label:'velocity', min:0.5, max:99.99, step:0.01, val:90, unit:'%c' },
+      { id:'years', label:'voyage', min:1, max:100, step:1, val:10, unit:'yr local' }
+    ],
+    compute: ({v, years}) => {
+      const beta = v / 100;
+      const gamma = 1 / Math.sqrt(1 - beta*beta);
+      const earthYears = years * gamma;
+      return { key:'Earth time elapsed', val: earthYears.toFixed(1), unit:`years — γ = ${gamma.toFixed(2)}, you age ${years} yr` };
+    } }
+];
+
+const ARCHIVE = [
+  { stamp:['REAL', '1905'], t:'On the Electrodynamics of Moving Bodies', body:'Einstein\'s special relativity paper. Time dilation enters physics formally for the first time.' },
+  { stamp:['REAL', '1949'], t:'Gödel\'s rotating universe', body:'A mathematically valid solution to GR\'s field equations in which closed timelike curves exist everywhere. Cited ever since.' },
+  { stamp:['REAL', '1988'], t:'Wormholes in spacetime', body:'Morris & Thorne demonstrate that traversable wormholes are not forbidden by GR; the open question is whether the required exotic matter exists.' },
+  { stamp:['REAL', '1991'], t:'Chronology protection conjecture', body:'Hawking proposes that quantum effects always destabilise any spacetime configuration that would form a CTC. Unproven; actively studied.' },
+  { stamp:['ARCH', 'cycle 7'], t:'On not visiting one\'s own past', body:'A handbook from a Tier-III civilization detailing the seventeen ways non-self-consistent visits had failed. Half the cases were avoided by social policy, not physics.' },
+  { stamp:['ARCH', 'cycle 12'], t:'The Aurelian Branch Atlas', body:'A catalog, maintained for 40,000 years, of branchings that the cataloguing civilization had detected from inside. Roughly half of the entries are themselves fictional in their own branch.' },
+  { stamp:['ARCH', 'cycle 14'], t:'Letters from a heat-death survivor', body:'A correspondence preserved by a long-lived computational mind across the final 10²⁰ years of the stelliferous era. The recipient was the same mind; both ends of the correspondence are equally late.' },
+  { stamp:['REAL', '2017'], t:'Loop quantum gravity in cosmology', body:'A modern programme attempting to derive a quantum theory of spacetime in which the Big Bang is replaced by a "bounce" — meaning time, in some sense, predates the Big Bang.' }
+];
+
+const STORY_MOODS = [
+  { id:'dread',     t:'Dread'     },
+  { id:'wonder',    t:'Wonder'    },
+  { id:'tenderness',t:'Tenderness'},
+  { id:'cold',      t:'Cold awe'  }
+];
+const STORY_ERAS = [
+  { id:'ancient', t:'Ancient' },
+  { id:'present', t:'Present' },
+  { id:'late',    t:'Late future' },
+  { id:'heatdeath', t:'Heat death' }
+];
+const STORY_PARADOX = [
+  { id:'grand',  t:'Grandfather' },
+  { id:'boot',   t:'Bootstrap' },
+  { id:'predest',t:'Predestination' },
+  { id:'frag',   t:'Fragmentation' }
+];
+
+function generateStory(sel) {
+  if (!sel.mood || !sel.era || !sel.paradox) return null;
+  const moodVerb = { dread:'realised, slowly,', wonder:'felt, for the first time,', tenderness:'understood, gently,', cold:'noted, without affect,' }[sel.mood];
+  const setting = {
+    ancient:'in a stone observatory above a desert that did not yet have a name',
+    present:'in a low-orbit research station, watching a clock she had carried up from the surface',
+    late:'in a neutrino lattice four thousand light-years from the last surviving star',
+    heatdeath:'in the final coherent computation, running on the cooling hide of a black hole'
+  }[sel.era];
+  const para = {
+    grand:'that the choice she had made forty years ago had also been made by someone else, in another version of herself she could now see at the edge of the apparatus',
+    boot:'that the message she had received as a child — the one that had set her on this path — was the same message she was now preparing to transmit',
+    predest:'that the fire she had come back to prevent had been started by the candle she now carried, and there had never been any other version',
+    frag:'that the woman she had been a microsecond ago no longer existed in any branch of reality that contained the woman she was now'
+  }[sel.paradox];
+  const closure = {
+    dread:'She did not move. The instrument hummed. Outside, the universe continued to be what it had to be.',
+    wonder:'She laughed once, softly. The data kept arriving. Somewhere, somewhen, a child was being born.',
+    tenderness:'She set the device down. Tomorrow, she thought, she would call her mother. There was time. There had always been time.',
+    cold:'She noted the result. The notation was precise. The notation was beautiful. The notation was final.'
+  }[sel.mood];
+  return `She ${moodVerb} ${setting}, ${para}. ${closure}`;
+}
+
+const FAQS = [
+  { q:'Is any of this real physics?',
+    a:'The seven theory cards, the four calculators, and the entries marked REAL in the archive are real, peer-reviewed physics. The machines are theoretically permitted by general relativity but have never been built and may not be buildable. The civilizations and the warfare are speculation. The story generator is fiction. The page tells you which is which.' },
+  { q:'Can humans actually time-travel?',
+    a:'Forward, yes. Continuously. Astronauts on the ISS return having aged measurably less than people on the ground. The interesting question is whether large-amplitude forward travel (relativistic voyages) and any backward travel are practically achievable. As of 2026, neither has been demonstrated.' },
+  { q:'Are wormholes real?',
+    a:'Wormholes are real solutions to the equations of general relativity. Whether they exist physically is unknown; whether traversable wormholes can be engineered depends on the existence of macroscopic negative-energy density, which has not been demonstrated.' },
+  { q:'What is the chronology protection conjecture?',
+    a:'Hawking\'s 1991 conjecture: the universe will not allow closed timelike curves to form, because quantum effects (vacuum fluctuations) diverge as one approaches the formation threshold and prevent it. It is a conjecture, not a proof; some recent work questions it.' },
+  { q:'Many-worlds — is that taken seriously?',
+    a:'Yes, by a substantial fraction of working physicists, especially in cosmology and quantum information. It is parsimonious in its postulates (no collapse) at the cost of vast ontology (all branches real). Whether it is true is debated; whether it is a coherent reading of quantum mechanics is largely settled in its favour.' },
+  { q:'Is this site bilingual?',
+    a:'Structure-only. The brief asked for a system architecture in English, with the i18n scaffold in place for future expansion to other languages. The data tables are organised so a Chinese (or other) translation can be added without touching the rendering logic.' },
+  { q:'Does it call any AI services?',
+    a:'No. The story generator is a deterministic local template that runs entirely in your browser. No remote calls. No analytics beyond an aggregate visit count shared across the Psyverse portfolio.' },
+  { q:'Why a black hole on the hero?',
+    a:'Because no other object in the universe makes the strangeness of time as visceral. A black hole is the place where general relativity\'s account of time becomes unignorable. It is the front door of the archive.' }
+];
+
+/* ============================================================
+   STATE & RENDER
+   ============================================================ */
+
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+let activeParadox = PARADOXES[0].id;
+const storySel = {};
+
+/* Timeline */
+function renderTimeline() {
+  const track = $('#timelineTrack'); track.innerHTML = '';
+  TIMELINE.forEach(c => {
+    const card = document.createElement('article');
+    card.className = 'tl-card';
+    card.style.setProperty('--tc', c.color);
+    card.innerHTML = `
+      <span class="marker"></span>
+      <div class="when">${c.when}</div>
+      <h3>${c.t}</h3>
+      <p>${c.body}</p>
+      <div class="epoch">${c.epoch}</div>
+    `;
+    track.appendChild(card);
+  });
+}
+
+/* Theory */
+function renderTheory() {
+  const grid = $('#theoryGrid'); grid.innerHTML = '';
+  THEORY.forEach(t => {
+    const card = document.createElement('article');
+    card.className = 'theory-card';
+    card.innerHTML = `
+      <div class="index">${t.idx}</div>
+      <h3>${t.t}</h3>
+      <div class="formula">${t.formula}</div>
+      <p>${t.body}</p>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+/* Paradox */
+function renderParadoxList() {
+  const list = $('#paradoxList'); list.innerHTML = '';
+  PARADOXES.forEach(p => {
+    const d = p.en;
+    const item = document.createElement('div');
+    item.className = 'paradox-item' + (activeParadox === p.id ? ' active' : '');
+    item.innerHTML = `<h3>${d.t}</h3><div class="desc">${d.desc}</div>`;
+    item.addEventListener('click', () => { activeParadox = p.id; renderParadoxList(); renderParadoxStage(); });
+    list.appendChild(item);
+  });
+}
+function renderParadoxStage() {
+  const p = PARADOXES.find(x => x.id === activeParadox);
+  const d = p.en;
+  const stage = $('#paradoxStage');
+  stage.innerHTML = `
+    <h3>${d.t}</h3>
+    <p class="premise">${d.premise}</p>
+    <h4>What if —</h4>
+    <div class="what-if-row">
+      ${d.forks.map((f, i) => `<button class="what-if-btn" data-idx="${i}"><span class="num">0${i+1}</span><span>${f.txt}</span></button>`).join('')}
+    </div>
+    <div class="paradox-result" id="paradoxResult"></div>
+  `;
+  stage.querySelectorAll('.what-if-btn').forEach(b => {
+    b.addEventListener('click', () => {
+      const i = parseInt(b.dataset.idx);
+      const r = $('#paradoxResult');
+      r.innerHTML = `<h4>${d.forks[i].txt}</h4><p>${d.forks[i].body}</p>`;
+      r.classList.add('shown');
+    });
+  });
+}
+
+/* Machines */
+function renderMachines() {
+  const grid = $('#machineGrid'); grid.innerHTML = '';
+  MACHINES.forEach(m => {
+    const card = document.createElement('article');
+    card.className = 'machine-card';
+    card.style.setProperty('--mc', m.color);
+    card.innerHTML = `
+      <div class="label">${m.label}</div>
+      <h3>${m.t}</h3>
+      <p>${m.body}</p>
+      <div class="specs">
+        ${m.specs.map(s => `<span><em>${s[0]}</em><strong>${s[1]}</strong></span>`).join('')}
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+/* Civilizations */
+function renderCivs() {
+  const grid = $('#civGrid'); grid.innerHTML = '';
+  CIVS.forEach(c => {
+    const card = document.createElement('article');
+    card.className = 'civ-card';
+    card.innerHTML = `
+      <div class="type">${c.type}</div>
+      <h3>${c.t}</h3>
+      <p>${c.body}</p>
+      <div class="scope">${c.scope}</div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+/* Warfare */
+function renderWarfare() {
+  const grid = $('#warfareGrid'); grid.innerHTML = '';
+  WARFARE.forEach(w => {
+    const card = document.createElement('article');
+    card.className = 'warfare-card';
+    card.innerHTML = `
+      <div class="type">${w.type}</div>
+      <h3>${w.t}</h3>
+      <p>${w.body}</p>
+      <div class="severity">${w.severity}</div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+/* Philosophy */
+function renderPhil() {
+  const grid = $('#philGrid'); grid.innerHTML = '';
+  PHIL.forEach(p => {
+    const card = document.createElement('article');
+    card.className = 'phil-card';
+    card.innerHTML = `
+      <div class="school">${p.school}</div>
+      <h3>${p.t}</h3>
+      <div class="question">${p.q}</div>
+      <p>${p.body}</p>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+/* Calculators */
+function renderCalcs() {
+  const grid = $('#calcsGrid'); grid.innerHTML = '';
+  CALCS.forEach(c => {
+    const card = document.createElement('article');
+    card.className = 'calc-card';
+    const inputsHtml = c.inputs.map(i =>
+      `<div class="calc-input">
+        <label>${i.label}</label>
+        <input type="range" min="${i.min}" max="${i.max}" step="${i.step}" value="${i.val}" data-id="${i.id}" data-calc="${c.id}" />
+        <input type="number" min="${i.min}" max="${i.max}" step="${i.step}" value="${i.val}" data-id="${i.id}" data-calc="${c.id}" />
+        <span class="unit">${i.unit}</span>
+      </div>`).join('');
+    card.innerHTML = `
+      <h3>${c.t}</h3>
+      <div class="tagline">${c.tagline}</div>
+      ${inputsHtml}
+      <div class="calc-output" id="out-${c.id}"></div>
+    `;
+    grid.appendChild(card);
+  });
+  // Wire up inputs
+  CALCS.forEach(c => {
+    const inputs = $$(`input[data-calc="${c.id}"]`);
+    const update = () => {
+      const params = {};
+      c.inputs.forEach(i => {
+        const inp = $$(`input[data-calc="${c.id}"][data-id="${i.id}"]`)[0];
+        params[i.id] = parseFloat(inp.value);
+      });
+      const out = c.compute(params);
+      const el = $('#out-' + c.id);
+      el.innerHTML = `<div class="key">${out.key}</div><div class="val">${out.val} <small>${out.unit}</small></div>`;
+    };
+    inputs.forEach(inp => {
+      inp.addEventListener('input', () => {
+        const peer = $$(`input[data-calc="${c.id}"][data-id="${inp.dataset.id}"]`).find(x => x !== inp);
+        if (peer) peer.value = inp.value;
+        update();
+      });
+    });
+    update();
+  });
+}
+
+/* Archive */
+function renderArchive() {
+  const grid = $('#archiveGrid'); grid.innerHTML = '';
+  ARCHIVE.forEach(a => {
+    const card = document.createElement('article');
+    card.className = 'archive-card';
+    card.innerHTML = `
+      <div class="stamp"><span>${a.stamp[0]}</span><span>${a.stamp[1]}</span></div>
+      <h3>${a.t}</h3>
+      <p>${a.body}</p>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+/* Story generator */
+function renderStoryGen() {
+  const grid = $('#genDims'); grid.innerHTML = '';
+  const dims = [
+    { id:'mood',    label:'Mood',    options: STORY_MOODS },
+    { id:'era',     label:'Era',     options: STORY_ERAS },
+    { id:'paradox', label:'Paradox', options: STORY_PARADOX }
+  ];
+  dims.forEach(dim => {
+    const block = document.createElement('div');
+    block.className = 'gen-dim';
+    const opts = dim.options.map(o => `<button type="button" class="gen-opt${storySel[dim.id] === o.id ? ' active' : ''}" data-dim="${dim.id}" data-val="${o.id}">${o.t}</button>`).join('');
+    block.innerHTML = `<h4>${dim.label}</h4><div class="gen-options">${opts}</div>`;
+    grid.appendChild(block);
+  });
+  grid.querySelectorAll('.gen-opt').forEach(b => {
+    b.addEventListener('click', () => {
+      const dim = b.dataset.dim;
+      storySel[dim] = b.dataset.val;
+      grid.querySelectorAll(`.gen-opt[data-dim="${dim}"]`).forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+    });
+  });
+}
+function runGen() {
+  const r = $('#genResult');
+  const story = generateStory(storySel);
+  if (!story) {
+    r.innerHTML = `<h4>Need three selections</h4><p class="narrative">Pick a mood, an era, and a paradox class to generate.</p>`;
+    r.classList.add('shown');
+    return;
+  }
+  const stamp = `[ mood: ${storySel.mood} · era: ${storySel.era} · paradox: ${storySel.paradox} ]  ·  deterministic local template — no remote AI was called`;
+  r.innerHTML = `<h4>Untitled</h4><p class="narrative">${story}</p><div class="stamp">${stamp}</div>`;
+  r.classList.add('shown');
+}
+
+/* FAQ */
+function renderFAQ() {
+  const list = $('#faqList'); list.innerHTML = '';
+  FAQS.forEach(f => {
+    const det = document.createElement('details');
+    det.className = 'faq';
+    det.innerHTML = `<summary>${f.q}</summary><div class="ans">${f.a}</div>`;
+    list.appendChild(det);
+  });
+}
+
+/* ============================================================
+   STARFIELD BACKGROUND
+   ============================================================ */
+function startStarfield() {
+  const c = document.getElementById('starfield');
+  const ctx = c.getContext('2d');
+  let w, h, stars;
+  const resize = () => {
+    w = c.width = innerWidth * devicePixelRatio;
+    h = c.height = innerHeight * devicePixelRatio;
+    c.style.width = innerWidth + 'px';
+    c.style.height = innerHeight + 'px';
+    const N = Math.min(220, Math.floor((w * h) / 22000));
+    const palette = ['#f5f4ff', '#7af3ff', '#d8b5ff', '#ffd66e'];
+    stars = Array.from({ length: N }, () => ({
+      x: Math.random() * w, y: Math.random() * h,
+      r: Math.random() * 1.3 + 0.2,
+      a: Math.random() * 0.8 + 0.2,
+      tw: Math.random() * 2 + 0.5,
+      ph: Math.random() * Math.PI * 2,
+      c: palette[Math.floor(Math.random() * palette.length)]
+    }));
+  };
+  const draw = (t) => {
+    ctx.clearRect(0, 0, w, h);
+    for (const s of stars) {
+      const alpha = s.a * (0.55 + 0.45 * Math.sin(t / 1000 * s.tw + s.ph));
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.r * devicePixelRatio, 0, Math.PI * 2);
+      ctx.fillStyle = s.c;
+      ctx.globalAlpha = alpha;
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    requestAnimationFrame(draw);
+  };
+  resize(); requestAnimationFrame(draw);
+  addEventListener('resize', resize);
+}
+
+/* ============================================================
+   BLACK HOLE — WebGL FRAGMENT SHADER
+   ============================================================ */
+const BH_VERT = `
+attribute vec2 a_pos;
+varying vec2 v_uv;
+void main() {
+  v_uv = a_pos;
+  gl_Position = vec4(a_pos, 0.0, 1.0);
+}`;
+const BH_FRAG = `
+precision highp float;
+varying vec2 v_uv;
+uniform float u_time;
+uniform vec2 u_res;
+
+float hash(vec2 p) {
+  return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453);
+}
+float noise(vec2 p) {
+  vec2 i = floor(p), f = fract(p);
+  f = f*f*(3.0 - 2.0*f);
+  float a = hash(i);
+  float b = hash(i + vec2(1.0, 0.0));
+  float c = hash(i + vec2(0.0, 1.0));
+  float d = hash(i + vec2(1.0, 1.0));
+  return mix(mix(a,b,f.x), mix(c,d,f.x), f.y);
+}
+
+void main() {
+  vec2 uv = (v_uv * u_res) / min(u_res.x, u_res.y);
+  float r = length(uv);
+  float a = atan(uv.y, uv.x);
+
+  // Black hole event horizon
+  float horizon = 0.18;
+  float photonRing = 0.21;
+
+  // Gravitational lensing distortion: bend rays nearer to the horizon
+  float bend = horizon * 1.3 / max(r, 0.05);
+  float sa = a + bend + u_time * 0.04;
+
+  // Accretion disk: an elliptical-projected ring of hot plasma
+  vec2 diskUV = vec2(uv.x, uv.y * 2.4);
+  float dr = length(diskUV);
+  float diskBand = smoothstep(0.30, 0.32, dr) * (1.0 - smoothstep(0.85, 1.05, dr));
+
+  // Disk noise — turbulent rotating plasma
+  float turb = noise(vec2(sa * 7.0, dr * 6.0 - u_time * 0.5)) * 0.55
+             + noise(vec2(sa * 14.0, dr * 12.0 + u_time * 0.7)) * 0.30
+             + noise(vec2(sa * 28.0, dr * 22.0 - u_time * 1.2)) * 0.15;
+
+  // Doppler-like asymmetry: the side rotating toward the viewer is brighter and bluer
+  float doppler = 0.5 + 0.5 * cos(sa);
+  vec3 hot   = vec3(1.00, 0.84, 0.42); // gold
+  vec3 warm  = vec3(0.71, 0.39, 1.00); // violet
+  vec3 cool  = vec3(0.00, 0.94, 1.00); // cyan
+  vec3 diskC = mix(warm, hot, doppler);
+  diskC = mix(diskC, cool, smoothstep(0.6, 1.0, doppler) * 0.8);
+
+  // Disk intensity by radius (brighter inside)
+  float intensity = exp(-pow((dr - 0.45) * 4.0, 2.0)) * (0.5 + turb * 0.9);
+  vec3 col = diskC * diskBand * intensity * 1.6;
+
+  // Photon ring — bright thin ring just outside horizon
+  float ring = smoothstep(photonRing - 0.005, photonRing, r) * (1.0 - smoothstep(photonRing, photonRing + 0.02, r));
+  col += vec3(1.0, 0.92, 0.6) * ring * 1.3;
+
+  // Lensing: stretched warm streaks tracking around horizon
+  float lensRing = smoothstep(photonRing + 0.005, photonRing + 0.10, r) * (1.0 - smoothstep(photonRing + 0.10, photonRing + 0.18, r));
+  float lensTurb = noise(vec2(sa * 18.0 + u_time * 1.5, r * 18.0)) * 0.6 + 0.4;
+  col += vec3(1.0, 0.7, 0.95) * lensRing * lensTurb * 0.4;
+
+  // Event horizon — pure void
+  float core = 1.0 - smoothstep(horizon - 0.008, horizon, r);
+  col *= 1.0 - core;
+
+  // Distance falloff
+  col *= 1.2 - smoothstep(0.0, 1.5, r) * 0.4;
+
+  // Ambient star sparkle outside disk
+  float far = smoothstep(0.6, 1.4, r);
+  float twinkle = step(0.997, hash(floor(uv * 240.0))) * far;
+  col += vec3(0.85, 0.95, 1.0) * twinkle * (0.4 + 0.6 * sin(u_time * 4.0 + uv.x * 100.0));
+
+  // Time-distortion ripple
+  float ripple = sin((r - u_time * 0.18) * 30.0) * 0.5 + 0.5;
+  col += vec3(0.0, 0.4, 0.6) * ripple * 0.04 * smoothstep(0.4, 1.2, r);
+
+  // Vignette
+  col *= 1.0 - smoothstep(1.0, 1.6, r) * 1.0;
+
+  gl_FragColor = vec4(col, 1.0);
+}`;
+
+function startBlackHole() {
+  const canvas = document.getElementById('blackhole');
+  const gl = canvas.getContext('webgl', { antialias: false, alpha: true });
+  if (!gl) return; // graceful fallback — hero still works without it
+
+  const compile = (type, src) => {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { console.warn(gl.getShaderInfoLog(s)); return null; }
+    return s;
+  };
+  const vs = compile(gl.VERTEX_SHADER, BH_VERT);
+  const fs = compile(gl.FRAGMENT_SHADER, BH_FRAG);
+  if (!vs || !fs) return;
+  const prog = gl.createProgram();
+  gl.attachShader(prog, vs); gl.attachShader(prog, fs);
+  gl.linkProgram(prog);
+  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { console.warn(gl.getProgramInfoLog(prog)); return; }
+  gl.useProgram(prog);
+
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const aPos = gl.getAttribLocation(prog, 'a_pos');
+  gl.enableVertexAttribArray(aPos);
+  gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes  = gl.getUniformLocation(prog, 'u_res');
+
+  let resizeOK = false;
+  const resize = () => {
+    const dpr = Math.min(devicePixelRatio || 1, 1.5);
+    const w = Math.floor(canvas.clientWidth * dpr);
+    const h = Math.floor(canvas.clientHeight * dpr);
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w; canvas.height = h;
+    }
+    gl.viewport(0, 0, w, h);
+    gl.uniform2f(uRes, w, h);
+    resizeOK = true;
+  };
+
+  const start = performance.now();
+  const tick = (now) => {
+    if (!resizeOK || canvas.clientWidth === 0) resize();
+    gl.uniform1f(uTime, (now - start) / 1000);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(tick);
+  };
+  resize();
+  addEventListener('resize', resize);
+  requestAnimationFrame(tick);
+}
+
+/* ============================================================
+   WORMHOLE — Canvas 2D animated tunnel
+   ============================================================ */
+let whThroat = 1.0;
+function startWormhole() {
+  const c = document.getElementById('wormholeCanvas');
+  const ctx = c.getContext('2d');
+  let w, h, t = 0;
+  const resize = () => {
+    const dpr = Math.min(devicePixelRatio || 1, 1.5);
+    const cw = c.clientWidth, ch = c.clientHeight;
+    if (cw === 0 || ch === 0) return;
+    c.width = Math.floor(cw * dpr); c.height = Math.floor(ch * dpr);
+    w = c.width; h = c.height;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  };
+  resize();
+  addEventListener('resize', resize);
+
+  const draw = () => {
+    if (!w || !h) { resize(); }
+    const cw = c.clientWidth, ch = c.clientHeight;
+    ctx.fillStyle = '#02020a';
+    ctx.fillRect(0, 0, cw, ch);
+    const cx = cw / 2, cy = ch / 2;
+    // Tunnel rings receding
+    const rings = 28;
+    for (let i = 0; i < rings; i++) {
+      const phase = (i / rings + t * 0.22) % 1;
+      const rad = phase * Math.max(cw, ch) * 0.85;
+      const alpha = (1 - phase) * 0.95;
+      const hue = (180 + phase * 180) % 360;
+      ctx.beginPath();
+      // Ellipse warped by sin to suggest curvature
+      const wobble = Math.sin(t * 2 + i * 0.3) * 4;
+      ctx.ellipse(cx + wobble, cy, rad, rad * 0.62, t * 0.04 + i * 0.05, 0, Math.PI * 2);
+      ctx.strokeStyle = `hsla(${hue}, 95%, 65%, ${alpha})`;
+      ctx.lineWidth = 1 + (1 - phase) * 1.5;
+      ctx.shadowColor = `hsla(${hue}, 95%, 70%, ${alpha * 0.6})`;
+      ctx.shadowBlur = 8;
+      ctx.stroke();
+    }
+    ctx.shadowBlur = 0;
+    // Throat glow
+    const grad = ctx.createRadialGradient(cx, cy, 0, cx, cy, Math.min(cw, ch) * 0.15);
+    grad.addColorStop(0, 'rgba(255, 214, 110, 0.85)');
+    grad.addColorStop(0.4, 'rgba(180, 101, 255, 0.45)');
+    grad.addColorStop(1, 'rgba(2, 2, 10, 0)');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, cw, ch);
+    // Streaks falling toward throat
+    for (let i = 0; i < 30; i++) {
+      const ph = (i * 0.13 + t * 0.5) % 1;
+      const ang = i * 0.42 + t * 0.05;
+      const r0 = Math.max(cw, ch) * 0.85 * (1 - ph);
+      const r1 = r0 * 0.85;
+      ctx.beginPath();
+      ctx.moveTo(cx + Math.cos(ang) * r0, cy + Math.sin(ang) * r0 * 0.62);
+      ctx.lineTo(cx + Math.cos(ang) * r1, cy + Math.sin(ang) * r1 * 0.62);
+      ctx.strokeStyle = `rgba(0, 240, 255, ${0.12 + 0.5 * (1 - ph)})`;
+      ctx.lineWidth = 1.4;
+      ctx.stroke();
+    }
+    t += 0.016;
+    requestAnimationFrame(draw);
+  };
+  draw();
+}
+
+function setWormholeThroat(km) {
+  whThroat = km;
+  const c = 2.998e8, G = 6.674e-11;
+  const rMet = km * 1000;
+  const rho = -(Math.pow(c, 4)) / (8 * Math.PI * G * rMet * rMet);
+  const formatted = rho.toExponential(1);
+  document.getElementById('whReadout').textContent = `throat r: ${km} km · ρ_exotic: ${formatted} J/m³`;
+}
+
+/* ============================================================
+   MULTIVERSE — SVG branching tree
+   ============================================================ */
+let mvNodes = [];
+let mvNextId = 0;
+let mvAutoTimer = null;
+
+function mvInit() {
+  mvNodes = [{ id: mvNextId++, parent: null, x: 60, y: 240, depth: 0, hue: 210 }];
+  mvRender();
+}
+function mvFork(parentNode) {
+  const baseHue = parentNode.hue;
+  const newDepth = parentNode.depth + 1;
+  const dx = 100;
+  const dy = 60 / Math.max(1, newDepth * 0.6);
+  const a = { id: mvNextId++, parent: parentNode.id, x: parentNode.x + dx, y: parentNode.y - dy * (1 + Math.random() * 1.5), depth: newDepth, hue: (baseHue + 30 + Math.random() * 30) % 360 };
+  const b = { id: mvNextId++, parent: parentNode.id, x: parentNode.x + dx, y: parentNode.y + dy * (1 + Math.random() * 1.5), depth: newDepth, hue: (baseHue + 90 + Math.random() * 60) % 360 };
+  // Clamp to viewport
+  const minY = 30, maxY = 450;
+  a.y = Math.max(minY, Math.min(maxY, a.y));
+  b.y = Math.max(minY, Math.min(maxY, b.y));
+  mvNodes.push(a, b);
+  mvRender();
+}
+function mvRender() {
+  const svg = document.getElementById('multiverseSvg');
+  // Clear
+  while (svg.firstChild) svg.removeChild(svg.firstChild);
+  // Edges
+  mvNodes.forEach(n => {
+    if (n.parent !== null) {
+      const p = mvNodes.find(x => x.id === n.parent);
+      if (p) {
+        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        const mx = (p.x + n.x) / 2;
+        const d = `M ${p.x} ${p.y} C ${mx} ${p.y}, ${mx} ${n.y}, ${n.x} ${n.y}`;
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', `hsla(${n.hue}, 90%, 70%, 0.5)`);
+        path.setAttribute('stroke-width', Math.max(0.8, 2 - n.depth * 0.18));
+        svg.appendChild(path);
+      }
+    }
+  });
+  // Nodes
+  mvNodes.forEach(n => {
+    const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    g.setAttribute('style', 'cursor: pointer;');
+    g.addEventListener('click', () => mvFork(n));
+    const r = Math.max(2.4, 6 - n.depth * 0.5);
+    const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    c.setAttribute('cx', n.x); c.setAttribute('cy', n.y); c.setAttribute('r', r);
+    c.setAttribute('fill', `hsla(${n.hue}, 95%, 65%, 0.95)`);
+    c.setAttribute('stroke', `hsla(${n.hue}, 95%, 80%, 0.5)`);
+    c.setAttribute('stroke-width', '1.5');
+    g.appendChild(c);
+    // Glow
+    const glow = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    glow.setAttribute('cx', n.x); glow.setAttribute('cy', n.y); glow.setAttribute('r', r * 2.4);
+    glow.setAttribute('fill', `hsla(${n.hue}, 95%, 65%, 0.12)`);
+    glow.setAttribute('stroke', 'none');
+    g.appendChild(glow);
+    svg.appendChild(g);
+  });
+  // Update viewBox if tree gets wide
+  const maxX = Math.max(...mvNodes.map(n => n.x), 200);
+  if (maxX > 1200) {
+    svg.setAttribute('viewBox', `0 0 ${maxX + 40} 480`);
+  }
+}
+
+/* Cinematic mode */
+function bindCinema() {
+  $('#cinemaToggle').addEventListener('click', () => {
+    document.body.classList.toggle('cinematic');
+    $('#cinemaToggle').classList.toggle('active');
+  });
+}
+
+/* Scroll progress */
+function bindScroll() {
+  const bar = $('#progress');
+  const upd = () => {
+    const html = document.documentElement;
+    const pct = html.scrollTop / (html.scrollHeight - html.clientHeight) * 100;
+    bar.style.width = pct + '%';
+  };
+  addEventListener('scroll', upd, { passive: true });
+  upd();
+}
+
+/* Wormhole controls */
+function bindWormholeControls() {
+  $$('.wh-btn[data-throat]').forEach(b => {
+    b.addEventListener('click', () => {
+      $$('.wh-btn[data-throat]').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      setWormholeThroat(parseFloat(b.dataset.throat));
+    });
+  });
+}
+
+/* Multiverse controls */
+function bindMultiverseControls() {
+  $('#mvReset').addEventListener('click', () => {
+    if (mvAutoTimer) { clearInterval(mvAutoTimer); mvAutoTimer = null; $('#mvAuto').classList.remove('active'); }
+    mvInit();
+  });
+  $('#mvAuto').addEventListener('click', () => {
+    if (mvAutoTimer) {
+      clearInterval(mvAutoTimer); mvAutoTimer = null;
+      $('#mvAuto').classList.remove('active');
+    } else {
+      mvAutoTimer = setInterval(() => {
+        if (mvNodes.length > 80) { clearInterval(mvAutoTimer); mvAutoTimer = null; $('#mvAuto').classList.remove('active'); return; }
+        const leaves = mvNodes.filter(n => !mvNodes.some(c => c.parent === n.id));
+        if (leaves.length > 0) {
+          const pick = leaves[Math.floor(Math.random() * leaves.length)];
+          mvFork(pick);
+        }
+      }, 380);
+      $('#mvAuto').classList.add('active');
+    }
+  });
+}
+
+/* Story generator binds */
+function bindStory() {
+  $('#genBtn').addEventListener('click', runGen);
+  $('#genReset').addEventListener('click', () => {
+    Object.keys(storySel).forEach(k => delete storySel[k]);
+    renderStoryGen();
+    $('#genResult').classList.remove('shown');
+    $('#genResult').innerHTML = '';
+  });
+}
+
+/* Boot */
+function renderAll() {
+  renderTimeline();
+  renderTheory();
+  renderParadoxList();
+  renderParadoxStage();
+  renderMachines();
+  renderCivs();
+  renderWarfare();
+  renderPhil();
+  renderCalcs();
+  renderArchive();
+  renderStoryGen();
+  renderFAQ();
+}
+
+addEventListener('DOMContentLoaded', () => {
+  renderAll();
+  bindCinema();
+  bindScroll();
+  bindWormholeControls();
+  bindMultiverseControls();
+  bindStory();
+  startStarfield();
+  startBlackHole();
+  startWormhole();
+  mvInit();
+});
+</script>
+</body>
+</html>
